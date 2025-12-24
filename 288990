@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <title>معرض الفواكه المتكامل</title>
+    <style>
+        /* التنسيقات العامة */
+        body {
+            background-color: #c7cfda;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        /* تنسيق القسم الأول (الرئيسية) */
+        .hero-section {
+            background-image: url('zoom.jpg');
+            background-color: #000000;
+            color: red;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .info-box {
+            background-color: black;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        video {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+        }
+
+        /* تنسيق القسم الثاني (التسجيل) */
+        .login-section {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .formbody input[type="text"], 
+        .formbody input[type="password"],
+        .formbody select {
+            margin: 10px 0;
+            padding: 10px;
+            width: 90%;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        
+        .submit {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            cursor: pointer;
+            font-size: 18px;
+            border-radius: 5px;
+        }
+
+        /* تنسيق القسم الثالث (الجدول) */
+        .table-section {
+            margin: 40px auto;
+            background: white;
+            padding: 20px;
+            width: 80%;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th, td {
+            padding: 15px;
+            border: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) { background-color: #f2f2f2; }
+
+        .fruit-img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="home" class="hero-section">
+        <h1>بسم الله الرحمن الرحيم</h1>
+        <h2>معرض فواكه</h2>
+        <h3>مرحباً بكم</h3>
+        <p>نبذة عن المعرض: أقل جودة من السوق</p>
+    </div>
+
+    <div class="info-box">
+        <p>الموقع: جنوب تقاطع العمارات شارع 45 | شعارنا: الجودة والتميز</p>
+        <p>تأسس عام 2020</p>
+    </div>
+
+    <center>
+        <h2><a href="#login">اضغط هنا لتسجيل الدخول</a></h2>
+    </center>
+
+    <video controls>
+        <source src="s.html.mp4" type="video/mp4">
+        متصفحك لا يدعم تشغيل الفيديو.
+    </video>
+
+    <center>
+        <a href="mailto:hind123@gmail.com">تواصل معنا عبر البريد الإلكتروني</a>
+    </center>
+
+    <hr>
+
+    <div id="login" class="login-section">
+        <center>
+            <h1>تسجيل الدخول</h1>
+            <h3><a href="#fruits">انتقل مباشرة لمعرض الفواكه</a></h3>
+        </center>
+        
+        <p class="pa1">الرجاء إدخال بياناتك:</p>
+        <form class="formbody">
+            <input type="text" placeholder="الاسم الأول" class="inputone"><br>
+            <input type="text" placeholder="رقم الهاتف" class="inputthre"><br>
+            <input type="password" placeholder="كلمة السر" class="inputfive"><br>
+            
+            <h4>تاريخ الميلاد</h4>
+            <select>
+                <option>الشهر</option>
+                <option>Jun</option>
+                <option>Mars</option>
+            </select>
+            <select>
+                <option>اليوم</option>
+                <option>Sun</option>
+                <option>Mon</option>
+            </select>
+            <select>
+                <option>السنة</option>
+                <option>1999</option>
+                <option>2000</option>
+            </select>
+            
+            <h4>النوع</h4>
+            <input type="radio" name="gender"> أنثى &nbsp;&nbsp;
+            <input type="radio" name="gender"> ذكر
+            <br><br>
+            <input type="submit" value="حفظ البيانات" class="submit">
+        </form>
+    </div>
+
+    <center>
+        <img src="R.HTML.jpeg" alt="صورة توضيحية" style="max-width:300px; border-radius: 10px;">
+    </center>
+
+    <hr>
+
+    <div id="fruits" class="table-section">
+        <center>
+            <h1>قائمة أنواع الفواكه</h1>
+            <h3><a href="#home">الرجوع لأعلى الصفحة</a></h3>
+            
+            <table>
+                <tr style="background-color: #333; color: white;">
+                    <th>النوع</th>
+                    <th>الصورة</th>
+                    <th>السعر</th>
+                </tr>
+                <tr>
+                    <td>التفاح</td>
+                    <td><img src="A.HTML.jpg" class="fruit-img"></td>
+                    <td>900</td>
+                </tr>
+                <tr>
+                    <td>البرتقال</td>
+                    <td><img src="B.HTML.jpg" class="fruit-img"></td>
+                    <td>800</td>
+                </tr>
+                <tr>
+                    <td>عنب</td>
+                    <td><img src="C.HTML.jpeg" class="fruit-img"></td>
+                    <td>700</td>
+                </tr>
+                <tr>
+                    <td>مانجو</td>
+                    <td><img src="D.HTML.jpeg" class="fruit-img"></td>
+                    <td>600</td>
+                </tr>
+                <tr>
+                    <td>موز</td>
+                    <td><img src="E.HTML.jpeg" class="fruit-img"></td>
+                    <td>500</td>
+                </tr>
+                <tr>
+                    <td>بطيخ</td>
+                    <td><img src="F.HTML.jpeg" class="fruit-img"></td>
+                    <td>400</td>
+                </tr>
+            </table>
+        </center>
+    </div>
+
+</body>
+</html>
